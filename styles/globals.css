@@ -1,0 +1,9 @@
+/* styles/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* простые утилки для «карточек iOS» */
+.card {
+  @apply rounded-3xl bg-white/70 dark:bg-white/10 border border-black/5 dark:border-white/10 shadow-[0_30px_70px_rgba(0,0,0,0.08)] backdrop-blur;
+}
